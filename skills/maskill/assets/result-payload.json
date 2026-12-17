@@ -1,0 +1,35 @@
+{
+  "kind": "teaching",
+  "track": "cloud",
+  "milestone_id": "m1",
+  "milestone_status": "done",
+  "summary": "Completed least-privilege IAM role design and verified policy evaluation tradeoffs.",
+  "score": 88,
+  "strengths": [
+    "Scoped workload permissions using temporary credentials"
+  ],
+  "gaps": [
+    "Cross-account assume-role trust policy conditions"
+  ],
+  "resolved_gaps": [
+    "IAM policy evaluation order"
+  ],
+  "recommended_tools": [
+    "AWS IAM Policy Simulator",
+    "Terraform"
+  ],
+  "terms": [
+    {
+      "term": "IAM Role",
+      "definition": "An identity with scoped permissions that workloads or users temporarily assume.",
+      "context": "Preferred over static access keys for compute workloads.",
+      "mastery": 2
+    },
+    {
+      "term": "Explicit Deny",
+      "definition": "A policy statement that overrides any explicit allow during IAM evaluation.",
+      "context": "Used in guardrails and service control policies.",
+      "mastery_delta": 1
+    }
+  ]
+}
